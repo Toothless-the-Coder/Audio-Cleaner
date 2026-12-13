@@ -15,7 +15,7 @@ This is a pcb with two chips on it, these chips take input from two 3.5mm audio 
 
 ##BOM
 | Name |	Description |	Link | Price	|
-|-----------|-------|--------|------|------|
+|-----------|-------|--------|------|
 | PCB |	To connect everything together |	cart.jlcpcb.com/shopcart/cart |	$88.26	|
 | Potentiometer |	To change the amount of bass boost |	www.mouser.com/en/ProductDetail/Alps-Alpine/RK09K1130ACL?qs=6EGMNY9ZYDQzEvxfrSIq9A%3D%3D |	$10.23	|
 | Print Legion | To get the case printed |	print-legion.hackclub.com |	$15	|
